@@ -16,6 +16,7 @@ import Calendar from './img/calendar.png'
 import ReactLogo from './img/ReactLogo.png'
 import SassLogo from './img/SassLogo.png'
 import PostgresLogo from './img/PostgresLogo.png'
+import FastAPILogo from './img/FastAPILogo.png'
 import JavaScriptLogo from './img/JavaScriptLogo.png'
 import ReduxLogo from './img/ReduxLogo.png'
 import Auth0Logo from './img/Auth0Logo.png'
@@ -33,6 +34,7 @@ import AngularLogo from './img/AngularLogo.png'
 import TailwindCSSLogo from './img/TailwindCSSLogo.png'
 import GeminiAPILogo from './img/GeminiAPILogo.png'
 import PuppeteerLogo from './img/PuppeteerLogo.png'
+import JarringJargonPage from './img/JarringJargonPage.png'
 import MaltAIPage from './img/MaltAIPage.png'
 import TypeScriptLogo from './img/TypeScriptLogo.png'
 import SCSSLogo from './img/SCSSLogo.png'
@@ -208,6 +210,76 @@ class Dev extends Component {
             </div> */}
 
         <section>
+          <h1 className="shoppies">Jarring Jargon</h1>
+          <div className="project">
+            <div className="left">
+              <Element className='start-section' name="schatz" >
+                <h2>❮❯ Complex Text Translator ❮❯</h2>
+              </Element>
+              <p>
+                Jarring Jargon is a full-stack web application designed to translate dense legal, medical, financial, technical, and other jargon into clear, everyday language.
+                Built with a React front end, it features custom light and dark themes, along with interactive Original/Simplified card toggles. The platform delivers structured,
+                scannable breakdowns of complex concepts with corrective notices when needed. The project includes a stateless Python and FastAPI back end deployed on FastAPI Cloud.
+                It is powered by the Google GenAI SDK, utilizing strict prompt guardrails, schema-enforced JSON outputs, and automatic domain-override logic. Furthermore, the server
+                side uses several backup AI models, allowing the system to automatically retry requests without interruption if a model fails.
+              </p>
+
+              <div className="focus">
+                <h4>❯❯ AI Analysis</h4>
+                <h4>❯❯ Context Routing</h4>
+                <h4>❯❯ Guardrails</h4>
+                <h4>❯❯ Auto-Retry</h4>
+              </div>
+              <div className='tech-used' id='schatz-tech'>
+                <div className='single-tech'>
+                  <img loading="lazy" src={ReactLogo} alt="React Logo" />
+                </div>
+
+                <div className='single-tech'>
+                  <img loading="lazy" src={HTMLLogo} alt="HTML Logo" />
+                </div>
+
+                <div className='single-tech'>
+                  <img loading="lazy" src={CSSLogo} alt="Tailwind CSS Logo" />
+                </div>
+
+                <div className='single-tech'>
+                  <img loading="lazy" src={JavaScriptLogo} alt="Javascript Logo" />
+                </div>
+
+                <div className='single-tech'>
+                  <img loading="lazy" src={FastAPILogo} alt="Node Logo" />
+                </div>
+
+                <div className='single-tech'>
+                  <img loading="lazy" src={GeminiAPILogo} alt="Gemini API Logo" />
+                </div>
+              </div>
+            </div>
+
+            <div className="right" id='shoppies-right'>
+              <img loading="lazy" className='maltai-page' src={JarringJargonPage} alt="MaltAI Front Page" />
+              <div className='web-sec'>
+                <div className='web-group'>
+                  <a className='web-link' href='https://jarring-jargon.vercel.app/' target='_blank'>To Website</a>
+                  <a className='web-arrow' href='https://jarring-jargon.vercel.app/' target='_blank'>⟶</a>
+                </div>
+
+                <div className='web-group'>
+                  <a className='web-link' href='https://github.com/LeviApp/jarring-jargon' target='_blank'>To Front-End Repo</a>
+                  <a className='web-arrow' href='https://github.com/LeviApp/jarring-jargon' target='_blank'>⟶</a>
+                </div>
+
+                <div className='web-group'>
+                  <a className='web-link' href='https://github.com/LeviApp/jarring-jargon-api' target='_blank'>To Back-End Repo</a>
+                  <a className='web-arrow' href='https://github.com/LeviApp/jarring-jargon-api' target='_blank'>⟶</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
           <h1 className="shoppies">Malt AI</h1>
           <div className="project">
             <div className="left">
@@ -223,12 +295,12 @@ class Dev extends Component {
                 results during upstream rate-limiting events, alongside custom conflict filtering and emergency guard safeguards.
               </p>
 
-<div className="focus">
-  <h4>❯❯ AI Analysis</h4>
-  <h4>❯❯ Batching</h4>
-  <h4>❯❯ Rate Guard</h4>
-  <h4>❯❯ PDF Download</h4>
-</div>
+              <div className="focus">
+                <h4>❯❯ AI Analysis</h4>
+                <h4>❯❯ Batching</h4>
+                <h4>❯❯ Rate Guard</h4>
+                <h4>❯❯ PDF Download</h4>
+              </div>
               <div className='tech-used' id='schatz-tech'>
                 <div className='single-tech'>
                   <img loading="lazy" src={ReactLogo} alt="React Logo" />
