@@ -556,10 +556,6 @@ class Dev extends Component {
                 </div>
 
                 <div className='single-tech'>
-                  <img loading="lazy" src={OMDBLogo} alt="OMDB Logo" />
-                </div>
-
-                <div className='single-tech'>
                   <img loading="lazy" src={DjangoLogo} alt="Django Logo" />
                 </div>
 
